@@ -2,8 +2,9 @@
 
   * 下载扩展程序，可从我的百度网盘下载
   
-http://pan.baidu.com/s/1qWmgtnm  密码：5mod
-    * 打开扩展程序，如下图所示
+http://p* an.baidu.com/s/1qWmgtnm  密码：5mod
+    
+打开扩展程序，如下图所示
 
 
 
@@ -15,14 +16,14 @@ http://pan.baidu.com/s/1qWmgtnm  密码：5mod
 
 
 
-![genotype matrix format](https://lh3.googleusercontent.com/Ief5WGw5X5G6R_XiZSoouINkNpDGvS06TUCAr9guvgn06vHceOYnscyIyMEcJfEXAHhTuw=w1342-h523)
+![genotype matrix format](https://lh5.googleusercontent.com/_OnrDaZnZwNn-Ty6Iqmh26P1UWST7Irv8qLgFBjgJWvXeU9y9MZSGMMiFjIBGv1sVTQHaA=w1342-h523)
 
 
 
   * 选择解压后的文件，如图所示
 
 
-![genotype matrix format](https://drive.google.com/open?id=0BxcsRHmcXUFUb0t3c3N1R3ByT2s&authuser=0)
+![genotype matrix format](https://lh6.googleusercontent.com/iTSTajxGG3bXXZIzVR_jwrtHvvqHKVRFDDd9U4ouXt3lfNX53ZO-aolPlO0VqAos3gKpeQ=w1342-h523)
 
 
 
