@@ -6,7 +6,7 @@ http://pan.baidu.com/s/1qWmgtnm  密码：5mod
 
 
 
-![genotype matrix format](https://drive.google.com/open?id=0BxcsRHmcXUFUSWlvYWNMa0VEYWs&authuser=0)
+![genotype matrix format](http://pan.baidu.com/s/1bnpU7QB)
 
 
 
