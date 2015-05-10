@@ -7,7 +7,7 @@ http://pan.baidu.com/s/1qWmgtnm  密码：5mod
 
 
 
-![genotype matrix format](https://drive.google.com/open?id=0BxcsRHmcXUFUY19UaG1TaUJHNEE&authuser=0)
+![genotype matrix format](https://drive.google.com/file/d/0BxcsRHmcXUFUSWlvYWNMa0VEYWs/view?usp=sharing)
 
 
 
