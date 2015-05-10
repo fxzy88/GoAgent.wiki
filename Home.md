@@ -1,10 +1,3 @@
-![genotype matrix format](https://github.com/freemao/pics/blob/master/data_excel.png)
-
-
-
-[IE代理设置](https://github.com/fxzy88/GoAgent/wiki/IE%E4%BB%A3%E7%90%86%E8%AE%BE%E7%BD%AE)
-
-
 
 # 你可以在下面的连接中选择你的需求，也可以在右边Pages中选择你的需求→
 
