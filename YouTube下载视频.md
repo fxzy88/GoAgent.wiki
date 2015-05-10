@@ -7,7 +7,7 @@ http://pan.baidu.com/s/1qWmgtnm  密码：5mod
 
 
 
-![github](https://drive.google.com/open?id=0BxcsRHmcXUFUSWlvYWNMa0VEYWs&authuser=0 "github")
+![github](https://lh3.googleusercontent.com/Ief5WGw5X5G6R_XiZSoouINkNpDGvS06TUCAr9guvgn06vHceOYnscyIyMEcJfEXAHhTuw=w1342-h523 "github")
 
 
 
@@ -15,7 +15,7 @@ http://pan.baidu.com/s/1qWmgtnm  密码：5mod
 
 
 
-![genotype matrix format](https://drive.google.com/open?id=0BxcsRHmcXUFULUFQWHg5SkRRZ1E&authuser=0)
+![genotype matrix format](https://lh3.googleusercontent.com/Ief5WGw5X5G6R_XiZSoouINkNpDGvS06TUCAr9guvgn06vHceOYnscyIyMEcJfEXAHhTuw=w1342-h523)
 
 
 
