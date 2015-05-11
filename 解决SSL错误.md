@@ -10,7 +10,7 @@
 * 打开设置，往下拉，就可以看到显示高级设置，如图所示
 
 
-https://lh3.googleusercontent.com/zdfaBZswViYE292Z4tXNih4P31mXEARv5DL8Z745aroZtmoidY3wTM4wttb8vt0RJhBTfw=w1325-h523
+![genotype matrix format](https://lh3.googleusercontent.com/zdfaBZswViYE292Z4tXNih4P31mXEARv5DL8Z745aroZtmoidY3wTM4wttb8vt0RJhBTfw=w1325-h523)
 
 
 * 点开高级设置，找到HTTPS/SSL，如图所示
