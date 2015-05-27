@@ -35,16 +35,10 @@
 ![genotype matrix format](https://lh3.googleusercontent.com/6ZH6UWUOCHl1jW-0drPJFt7SBRDYsYU4MpB6r8OtPCU=s197-p-no)
 
 
-![genotype matrix format](https://lh6.googleusercontent.com/nG-IdBMRVY1zJABkbqmeKm3jpsYjbAdupBeCSMztJRY7AzpiUCYONBKR2PI_TmQdQlblsA=w1325-h523.jpg)
+![genotype matrix format](https://lh3.googleusercontent.com/dHI4Q2KgXo-r1fQXuP1BX6Cc9GOj3RElAl_CwlZ88sQ=s197-p-no)
 
 
-![genotype matrix format](https://lh4.googleusercontent.com/Gfz45H4nSws2f6tSLnKS17phaOogJST4Bz9OhU0oWVlqt_4nSy6sbl9wA9_B1pRWnzTRcA=s190.jpg)
 
-
-![genotype matrix format](https://lh4.googleusercontent.com/w4s3Hiq-vHDR18Y8vOUKBnlY9MDJGzcVJBEH7Ii3QNL7ZyowP-TQEqQOnBOZW5XT_RXYFQ=s190.jpg)
-
-
-![genotype matrix format](https://lh4.googleusercontent.com/o8go7_Ve-99dgmERj2Du4MsT_6kbtPU7PQ2hAsQQ7JlkCst5UBvACk2b7pxfZdut3aDnDA=s190.jpg)
 
 
 
