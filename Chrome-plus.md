@@ -7,7 +7,7 @@
 
 
 
-# 电脑内存下的建议使用[火狐版](https://github.com/fxzy88/GoAgent/wiki/Firefox-plus)
+# 电脑内存小的建议使用[火狐版](https://github.com/fxzy88/GoAgent/wiki/Firefox-plus)
  
 ***
 
