@@ -10,29 +10,29 @@
 * 打开设置，往下拉，就可以看到显示高级设置，如图所示
 
 
-![genotype matrix format](https://lh3.googleusercontent.com/vw4BHLHOA9fFZMKf_vqJeZ7hbotgKTd7nLT9ZRkva4U=w219-h207-p-no.jpg)
+![genotype matrix format](https://lh3.googleusercontent.com/-VMhENRgU42dyvL-lQ3TwAgm_FJOWn4Apt4C4EiY8bU=s197-p-no)
 
 
 * 点开高级设置，找到HTTPS/SSL，如图所示
 
 
-![genotype matrix format](https://lh6.googleusercontent.com/A9p_VYmb8bIYmaywvU3YnHYf3QUmfFnh-nQqQ4gYz9u5slDOWE4yAAzHmBNQZ7J8vno17Q=s190.jpg)
+![genotype matrix format](https://lh3.googleusercontent.com/77WH0RpJzTbxyNnBTnQsD9eBGeLqhiV5G5ksBwa3FlY=s197-p-no)
 
 
 
 * 点击管理证书，并按图示操作
 
 
-![genotype matrix format](https://lh5.googleusercontent.com/CjYGgjC8hr-m0xy9HW6_JrTBHH-EF9e-fHCQhQmmAocYrGMRqd9WcbyaqfoZy6h_6y0DBw=s190.jpg)
+![genotype matrix format](https://lh3.googleusercontent.com/-a8YTgEiSPYc/VWU3bFK-9tI/AAAAAAAAAP8/zLufc308cl4/w506-h432/%2524EQ2%25240%255BWU05KFX%257DD4PMQ8TR.png)
 
 
-![genotype matrix format](https://lh4.googleusercontent.com/4Fofry_AARR8twsgvTH-0nccz-i5yV3UUMMYMaR3OtakXhZdPJsOEQ9g4iJFdAGsLbHWtA=s190.jpg)
+![genotype matrix format](https://lh3.googleusercontent.com/8NuYfLx2nzK4Zew1zjDitMvr5MTq0i3SUHdfXnbO66Y=s197-p-no)
 
 
-![genotype matrix format](https://lh6.googleusercontent.com/qDu-Q0OqgP1qxjE09pCEp8ChN-HgbvUBvjmGuMx6dDQsozvgiNGh7qaJQoQy2QkN3zWSTA=s190.jpg)
+![genotype matrix format](https://lh3.googleusercontent.com/WgdrDcYoizTX91XSKKO22jhViYnOlc3iqKh4dD5kYHg=s197-p-no)
 
 
-![genotype matrix format](https://lh4.googleusercontent.com/w4s3Hiq-vHDR18Y8vOUKBnlY9MDJGzcVJBEH7Ii3QNL7ZyowP-TQEqQOnBOZW5XT_RXYFQ=w1325-h523.jpg)
+![genotype matrix format](https://lh3.googleusercontent.com/6ZH6UWUOCHl1jW-0drPJFt7SBRDYsYU4MpB6r8OtPCU=s197-p-no)
 
 
 ![genotype matrix format](https://lh6.googleusercontent.com/nG-IdBMRVY1zJABkbqmeKm3jpsYjbAdupBeCSMztJRY7AzpiUCYONBKR2PI_TmQdQlblsA=w1325-h523.jpg)
