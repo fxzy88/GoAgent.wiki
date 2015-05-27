@@ -2,7 +2,7 @@
 
 
 ![genotype matrix format]
-(https://lh4.googleusercontent.com/sjVXWB_g2hMZntKYt8BR2X1bI_QYYIbaiOTKX7qS8p-0fE6O9w6oEsCRp6aT7gT-9ZMQgQ=s190)
+(https://lh3.googleusercontent.com/OknNLTZI1wYsm-29MWUH9z2RZamiLO3Ez5sMRpF9Ot8=s197-p-no)
 
 
 
