@@ -8,7 +8,7 @@ http://p* an.baidu.com/s/1qWmgtnm  密码：5mod
 
 
 
-![github](https://lh3.googleusercontent.com/Ief5WGw5X5G6R_XiZSoouINkNpDGvS06TUCAr9guvgn06vHceOYnscyIyMEcJfEXAHhTuw=w1342-h523 "github")
+![github](https://lh3.googleusercontent.com/-VMhENRgU42dyvL-lQ3TwAgm_FJOWn4Apt4C4EiY8bU=s197-p-no)
 
 
 
@@ -16,14 +16,14 @@ http://p* an.baidu.com/s/1qWmgtnm  密码：5mod
 
 
 
-![genotype matrix format](https://lh5.googleusercontent.com/_OnrDaZnZwNn-Ty6Iqmh26P1UWST7Irv8qLgFBjgJWvXeU9y9MZSGMMiFjIBGv1sVTQHaA=w1342-h523)
+![genotype matrix format](https://lh3.googleusercontent.com/BvCmdTXfwxEz1SB8uKNIKCwsB-3a5QB2KsAj8-XCV0Y=s197-p-no)
 
 
 
   * 选择解压后的文件，如图所示
 
 
-![genotype matrix format](https://lh6.googleusercontent.com/iTSTajxGG3bXXZIzVR_jwrtHvvqHKVRFDDd9U4ouXt3lfNX53ZO-aolPlO0VqAos3gKpeQ=w1342-h523)
+![genotype matrix format](https://lh3.googleusercontent.com/bpCUH1_J1xu1l-X8k1N0SlcisHei8HE6Bqo2Jhzqd6o=s197-p-no)
 
 
 
