@@ -1,7 +1,7 @@
 
 # 步骤：
 
-* 下载客户端 链接：http://pan.baidu.com/s/1gdhFCTd 密码：exgp
+### * 下载客户端 链接：http://pan.baidu.com/s/1gdhFCTd 密码：exgp
 * 填写账号信息
 * 打开chromre浏览器，在[switchyomega](https://github.com/fxzy88/GoAgent/wiki/Proxy-SwitchySharp)里设置如下图代理方式，即新建情景模式：
 
