@@ -11,8 +11,9 @@
  
 ***
 
-# 刚下载下来可能无法使用，更新下ip就可以了，你可以运行ipupdate文件里面的ip1，或则ip2来更新，更新前建议关闭360等安全软件，
-  你也可以[搜ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)更新ip。
+# 刚下载下来可能无法使用，更新下ip就可以了，你可以运行ipupdate文件里面的ip1，或则ip2来更新，更新前建议关闭360等安全软件，你也可以[搜ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)更新ip。
+
+***
 
   
 # 注意：该软件是我分享的别人的，在他的基础上稍加修改而来，有问题可以在twitter找我@apples12422，或则联系本软件作者：twitter@comeforu2012  邮箱 comeforu2012@gmail.com,谢谢！
