@@ -34,7 +34,7 @@
  * 将文本中的appid复制，再右键点上传窗口，粘贴进去，然后回车。如下图：
 
 
-![genotype matrix format](https://lh3.googleusercontent.com/4y4lBYDZFIwAWjtdl8yyljdLdqjRXULKBkJToHYIMR4=s197-p-no)
+![genotype matrix format](https://lh6.googleusercontent.com/-zEI3JQPqJ_0/VWU4lvUSvaI/AAAAAAAAAQw/P4V-bJiyF50/w576-h187-no/68747470733a2f2f716e7a6b73772e626c333330312e6c69766566696c6573746f72652e636f6d2f79326d503944707a716552316f53572d4a784d776c6656504a446c6167334f7857746d35724f787579354453374e59766c4c654e51574831775357.png)
 
 
  * 然后输入你的google账号和密码
