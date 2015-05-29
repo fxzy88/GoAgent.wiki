@@ -15,6 +15,5 @@
 * [搜IP教程](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)
 * [解决SSL错误](https://github.com/fxzy88/GoAgent/wiki/%E8%A7%A3%E5%86%B3SSL%E9%94%99%E8%AF%AF)
 * [GoAgent教程](https://github.com/fxzy88/GoAgent/wiki/GoAgent%E6%95%99%E7%A8%8B)
-* [常见问题](https://github.com/fxzy88/GoAgent/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 * [Proxy SwitchySharp](https://github.com/fxzy88/GoAgent/wiki/Proxy-SwitchySharp)
 * [Shadowsocks](https://github.com/fxzy88/GoAgent/wiki/Shadowsocks)
