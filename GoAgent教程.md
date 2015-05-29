@@ -17,7 +17,7 @@
 
 
 
-     2.将创建好的几个appid复制到文本中用单竖线|隔开，比如：exemple001a|exemple02a|exemple03a
+     2.将创建好的几个appid复制到文本中用单竖线|隔开，比如：exemple001a|exemple02a|exemple00c
 
      3.转到这个页面：https://www.google.com/settings/security/lesssecureapps 将不够安全的应用的访问权限设置成启用。
 
