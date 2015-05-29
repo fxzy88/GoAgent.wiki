@@ -3,7 +3,7 @@
 ### 下载gogo，并放到local文件夹里面，我这里提供的chrome翻墙软件不必下载，在agent文件夹里面就有。
    gogo需Microsoft .NET Framework 4.0的环境支持，没有的去360软件管理下载即可
 
-*** 打开gogo把线程调到最大，测试次数调到最小，点随机测试**
+* **打开gogo把线程调到最大，测试次数调到最小，点随机测试**
 
 
 ![genotype matrix format](https://lh3.googleusercontent.com/-9UOsrW_w1Vs/VWhlg8qm_rI/AAAAAAAAAS4/DCzfb_avS98/w506-h431/2%2529K%2540Q_%2529V%2528HXRARQLR%2528%25404OJD.png)
