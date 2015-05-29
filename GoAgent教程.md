@@ -55,7 +55,7 @@
 
    [iplist]
   google_cn =  （填ip）
-  google—hk =  （填ip）
+  google_hk =  （填ip）
 
  * 打开配置文件proxy.ini   把appid= goagent换成appid= 你申请的appid ,   password= cfu   3.2.3版本的不填  3.1.2版本填cfu
 保持即可。
