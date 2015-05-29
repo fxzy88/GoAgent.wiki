@@ -48,7 +48,7 @@
  * 上传成功即
 
 
- ![genotype matrix format](https://lh3.googleusercontent.com/5bpl0ftP-lQg_8gj4tf8XmjpTPxuAeTkfBqvjvEJC9I=s197-p-no)
+ ![genotype matrix format](https://lh4.googleusercontent.com/5bpl0ftP-lQg_8gj4tf8XmjpTPxuAeTkfBqvjvEJC9I=w469-h143-no)
 
 
  * 然后打开解压后的GoAgent主程序，代开local 新建记事本命名为proxy.user.ini  填写：
