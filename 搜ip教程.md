@@ -1,5 +1,7 @@
+# 当代理窗口出现大批黄色字体时，说明IP不能用了，需要换ip，你可以给朋友要ip替换到配置文件proxy.user.ini里面，也可以用gogo搜。
+
 # 下载gogo，并放到local文件夹里面，我这里提供的chrome翻墙软件不必下载，在agent文件夹里面就有。
-   gogo需 net4.0支持，没有的去360软件管理下载即可
+   gogo需Microsoft .NET Framework 4.0的环境支持，没有的去360软件管理下载即可
 
 * 打开gogo把线程调到最大，测试次数调到最小，点随机测试
 
