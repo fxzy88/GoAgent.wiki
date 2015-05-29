@@ -4,5 +4,5 @@
 
 ***
 ## 说明：
-* 这三个VPN免费，无流量时间限制
-* 这三个VPN只是临时用还好，如果打算长期用，建议使用[GAE+chrome](https://github.com/fxzy88/GoAgent/wiki/Chrome-plus)或则[GAE+Firefox](https://github.com/fxzy88/GoAgent/wiki/Firefox-plus)或其他收费的VPN
+### 1、这三个VPN免费，无流量时间限制
+### 2、这三个VPN只是临时用还好，如果打算长期用，建议使用[GAE+chrome](https://github.com/fxzy88/GoAgent/wiki/Chrome-plus)或则[GAE+Firefox](https://github.com/fxzy88/GoAgent/wiki/Firefox-plus)或其他收费的VPN
