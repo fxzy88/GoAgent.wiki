@@ -55,11 +55,11 @@
 
    [iplist]
 
-  google_cn =  （填ip）
+  google_cn = ip地址
 
-  google_hk =  （填ip）
+  google_hk = ip地址
 
- * 打开配置文件proxy.ini   把appid= goagent换成appid= 你申请的appid ,   password= cfu   3.2.3版本的password=后面不填  3.1.2版本填cfu
+ * 打开配置文件proxy.ini   把appid= **goagent**换成appid= **你申请的appid** ,   password= **cfu**   3.2.3版本的password=后面不填  3.1.2版本填cfu
 保持即可。
 
 ### 例如
@@ -83,6 +83,6 @@ enable = 1
 
   **google_hk =  74.125.237.44|64.233.188.198|64.233.188.18|**
 
- * 注意3.2.3版本password中不需要填cfu，从其他地方下载的3.1.2版本也不需要填。因为我这里提供的这个设置了密码，默认的是没有密码的，所以需要填写，切记！ip填的是用gogo搜出来的ip。
+ * 注意3.2.3版本password中不需要填cfu，从其他地方下载的3.1.2版本也不需要填。因为我这里提供的这个设置了密码，默认的是没有密码的，所以需要填写，切记！ip填的是用gogo搜出来的ip。还有一点就是，上述地方，=后面都有空格，切记！
 
   
