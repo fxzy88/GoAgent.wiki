@@ -6,7 +6,5 @@
 
 * [Firefox](https://github.com/fxzy88/Firefox/wiki)
 * [MAC OS](https://github.com/fxzy88/MAC-OS/wiki)
-* [YouTube视频下载](https://github.com/fxzy88/GoAgent/wiki/YouTube%E4%B8%8B%E8%BD%BD%E8%A7%86%E9%A2%91)
-* [安卓](https://github.com/fxzy88/GoAgent/wiki/%E5%AE%89%E5%8D%93)
-* [VPN下载](https://github.com/fxzy88/GoAgent/wiki/VPN%E4%B8%8B%E8%BD%BD)
 * [Shadowsocks](https://github.com/fxzy88/Shadowsocks/wiki/Shadowsocks)
+* [XX-net](https://github.com/XX-net/XX-Net/wiki)
