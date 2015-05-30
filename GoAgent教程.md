@@ -64,7 +64,7 @@
 
 ### 例如
 
-3.1.2这样填写（proxy.ini文件）：找到[gae] enable= 1这里，把appid和password填上去
+3.1.2这样填写（proxy.ini文件）：找到[gae] enable= 1这里，把appid和password填上去，3.2.3版本password=后面空着
 
 [gae]
 
