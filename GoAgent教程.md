@@ -51,7 +51,7 @@
  ![genotype matrix format](https://lh4.googleusercontent.com/5bpl0ftP-lQg_8gj4tf8XmjpTPxuAeTkfBqvjvEJC9I=w469-h143-no)
 
 
- * 然后打开解压后的GoAgent主程序，代开local 新建记事本命名为proxy.user.ini  填写：
+ * 然后打开解压后的GoAgent主程序，打开local文件夹， 新建记事本，命名为proxy.user.ini  里面填写：
 
    [iplist]
 
@@ -59,7 +59,7 @@
 
   google_hk = ip地址
 
- * 打开配置文件proxy.ini   把appid= **goagent**换成appid= **你申请的appid** ,   password= **cfu**   3.2.3版本的password=后面不填  3.1.2版本填cfu
+ * 打开配置文件proxy.ini   把appid= **goagent**中的goagent**你申请的appid** ,   **3.1.2版本password= **cfu**   3.2.3版本password= **
 保持即可。
 
 ### 例如
