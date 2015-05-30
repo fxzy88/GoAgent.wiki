@@ -1,5 +1,5 @@
 # 说明
-### 本软件包含chrome浏览器，并且可以云端更新ip和id，如果遇到页面出现“Over Quota”就是流量用完了，请进入ip_id_Update文件夹，运行里面的id_1.bat或id_2.bat更新流量。运行ip-1和ip-2可以更新ip。建议有一点电脑基础的朋友按照“[GoAgent](https://github.com/fxzy88/GoAgent/wiki/GoAgent%E6%95%99%E7%A8%8B)”教程创建自己专用的流量，这样就不用担心流量不足的问题。
+### 本软件包含chrome浏览器，并且可以云端更新ip和id，如果遇到页面出现“Over Quota”就是流量用完了，请进入ip_id_Update文件夹，运行里面的id_1.bat或id_2.bat更新流量。运行ip-1.bat和ip-2.bat可以更新ip。建议有一点电脑基础的朋友按照“[GoAgent](https://github.com/fxzy88/GoAgent/wiki/GoAgent%E6%95%99%E7%A8%8B)”教程创建自己专用的流量，这样就不用担心流量不足的问题。
 
 
 ***
