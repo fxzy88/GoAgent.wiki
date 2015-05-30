@@ -18,4 +18,5 @@
 * [Shadowsocks](https://github.com/fxzy88/GoAgent/wiki/Shadowsocks)
 * [VPN下载](https://github.com/fxzy88/GoAgent/wiki/VPN%E4%B8%8B%E8%BD%BD)
 * [火狐问题](https://github.com/fxzy88/Firefox/wiki)
+* [MAC OS问题](https://github.com/fxzy88/MAC-OS/wiki)
 
