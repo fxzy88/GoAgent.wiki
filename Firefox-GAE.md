@@ -7,7 +7,7 @@
 
 ***
 
-### 刚下载下来可能无法使用，更新下ip就可以了，你可以运行ipupdate文件里面的ip1，或则ip2来更新，更新前建议关闭360等安全软件，你也可以[搜ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)更新ip。
+### 刚下载下来可能无法使用，更新下ip就可以了，你可以运行ipupdate文件里面的ip1，或则ip2来更新，更新前建议关闭360等安全软件，你也可以[搜ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)更新ip。若有其他问题，请[点这](https://github.com/fxzy88/Firefox/wiki)
 
 ***
 
