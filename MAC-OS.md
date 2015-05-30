@@ -3,3 +3,6 @@
 
 
 ### 链接：https://github.com/comeforu2012/GoAgentForMacOS/wiki
+
+
+### 若有其他问题，请[点这](https://github.com/fxzy88/MAC-OS/wiki)
