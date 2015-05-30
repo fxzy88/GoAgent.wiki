@@ -4,10 +4,8 @@
 
 ***
 
-* [GoAgent](https://github.com/fxzy88/GoAgent/wiki)
 * [Firefox+GAE](https://github.com/fxzy88/GoAgent/wiki/Firefox-GAE)
-* [GoAgent客户端](https://github.com/fxzy88/GoAgent/wiki/GoAgent%E5%AE%A2%E6%88%B7%E7%AB%AF)
-* [MAC OS](https://github.com/fxzy88/GoAgent/wiki/MAC-OS)
+* [MAC OS](https://github.com/fxzy88/MAC-OS/wiki)
 * [YouTube视频下载](https://github.com/fxzy88/GoAgent/wiki/YouTube%E4%B8%8B%E8%BD%BD%E8%A7%86%E9%A2%91)
 * [安卓](https://github.com/fxzy88/GoAgent/wiki/%E5%AE%89%E5%8D%93)
 * [VPN下载](https://github.com/fxzy88/GoAgent/wiki/VPN%E4%B8%8B%E8%BD%BD)
