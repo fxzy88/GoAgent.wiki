@@ -59,7 +59,7 @@
 
   google_hk = ip地址
 
- * 打开配置文件proxy.ini   把appid= **goagent**中的goagent**你申请的appid** ,   **3.1.2版本password= **cfu**   3.2.3版本password= **
+ * 打开配置文件proxy.ini   把appid= **goagent**中的goagent**换成你申请的appid** ,   **3.1.2版本password= **cfu**   3.2.3版本password= **
 保持即可。
 
 ### 例如
