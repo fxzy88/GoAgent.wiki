@@ -6,5 +6,5 @@
 
 * [Firefox](https://github.com/fxzy88/Firefox/wiki)
 * [MAC OS](https://github.com/fxzy88/MAC-OS/wiki)
-* [Shadowsocks](https://github.com/fxzy88/Shadowsocks/wiki/Shadowsocks)
+* [Shadowsocks](https://github.com/fxzy88/Shadowsocks/wiki)
 * [XX-net](https://github.com/XX-net/XX-Net/wiki)
