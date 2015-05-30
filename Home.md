@@ -16,4 +16,4 @@
 * [GoAgent教程](https://github.com/fxzy88/GoAgent/wiki/GoAgent%E6%95%99%E7%A8%8B)
 * [Proxy SwitchySharp](https://github.com/fxzy88/GoAgent/wiki/Proxy-SwitchySharp)
 * [VPN下载](https://github.com/fxzy88/GoAgent/wiki/VPN%E4%B8%8B%E8%BD%BD)
-
+* [Shadowsocks]https://github.com/fxzy88/Shadowsocks/wiki/Shadowsocks
