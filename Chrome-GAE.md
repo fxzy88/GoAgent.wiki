@@ -7,7 +7,7 @@
 
 
 
-### 电脑内存小的建议使用[火狐版](https://github.com/fxzy88/GoAgent/wiki/Firefox-GAE)
+### 电脑内存小于2G的建议使用[火狐版](https://github.com/fxzy88/GoAgent/wiki/Firefox-GAE)
  
 ***
 
