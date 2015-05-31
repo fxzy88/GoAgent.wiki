@@ -84,12 +84,22 @@ enable = 1
 
   **google_hk =  74.125.237.44|64.233.188.198|64.233.188.18|**
 
- * 注意3.2.3版本password中不需要填cfu，从其他地方下载的3.1.2版本也不需要填。因为我这里提供的这个设置了密码，默认的是没有密码的，所以需要填写，切记！ip填的是用**gogo搜出来的ip**，也可以随意填，然后用[GoGo搜ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)导入。还有一点就是，上述地方**，=后面都有空格**，切记！如果代理页面出现大批黄色字体，请[换ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)解决。
+ * **注意**3.2.3版本password中不需要填cfu，从其他地方下载的3.1.2版本也不需要填。因为我这里提供的这个设置了密码，默认的是没有密码的，所以需要填写，切记！ip填的是用**gogo搜出来的ip**，也可以随意填，然后用[GoGo搜ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)导入。还有一点就是，上述地方**，=后面都有空格**，切记！如果代理页面出现大批黄色字体，请[换ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)解决。
 
 
 ## 二、部署浏览器
 * 下载chrome，360安全卫士软件管理就有
 * [配置浏览器](https://github.com/fxzy88/GoAgent/wiki/Proxy-SwitchySharp)
+
+## 三、如何使用
+* 代开GoAgent
+* 打开chrome，选择8087全局代理(GoAgent)
+
+![github](https://lh3.googleusercontent.com/-kLuPspBk0Ns/VWrf1rjcatI/AAAAAAAAAbo/_nmELJafQKE/w506-h930/JW2V38%2524V_GMSVBM4M5EBE%257E0.png)
+
+* 你也可以按照上图选择自由切换，自由切换模式下，遇到打不开的网页，点新建规则，把www换成*即可。
+
+
 
 
 
