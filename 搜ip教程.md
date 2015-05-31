@@ -1,7 +1,7 @@
 ## 当代理窗口出现大批黄色字体时，说明IP不能用了，需要换ip，你可以给朋友要ip替换到配置文件proxy.user.ini里面，也可以用gogo搜。
 
 ### 下载gogo，并放到local文件夹里面，我这里提供的配置好的[翻墙](https://github.com/fxzy88/GoAgent/wiki/Chrome-GAE)[软件](https://github.com/fxzy88/Firefox/wiki/Firefox-GAE)不必下载，在agent文件夹里面就有。
-   **gogo需Microsoft .NET Framework 4.0的环境支持，下载地址[点这]( http://www.microsoft.com/zh-cn/download/details.aspx?id=17718)，也可以去360软件管理下载即可**
+   **gogo需Microsoft .NET Framework 4.0的环境支持，下载地址[点这]( http://www.microsoft.com/zh-cn/download/details.aspx?id=17718)，也可以去360软件管理下载**
 
 * **打开gogo把线程调到最大，测试次数调到最小，点随机测试**
 
