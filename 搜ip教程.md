@@ -16,7 +16,7 @@
 
 * **重启代理即可**
 
-* **需要注意的是，测试时间可能有点长，因地而异，请耐心等待 ，你也可以[修改TCP/IP链接次数](https://github.com/fxzy88/GoAgent/wiki/GoGo%E4%BD%BF%E7%94%A8%E5%B0%8F%E6%8A%80%E5%B7%A7)，提高效率**
+* **需要注意的是，测试时间可能有点长，因地而异，请耐心等待 ，XP可以通过[修改TCP/IP链接次数]提高速度(https://github.com/fxzy88/GoAgent/wiki/GoGo%E4%BD%BF%E7%94%A8%E5%B0%8F%E6%8A%80%E5%B7%A7)，提高效率**
 
 
 ## gogo下载链接：http://pan.baidu.com/s/1pJOcKg7 密码：e3x1
