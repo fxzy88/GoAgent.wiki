@@ -1,1 +1,1 @@
-有问题在twitter找我：@apples24222
+如果发现链接失效，或则有其他问题请在twitter找我：@apples24222
