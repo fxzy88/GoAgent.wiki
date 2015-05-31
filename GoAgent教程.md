@@ -88,7 +88,7 @@ enable = 1
 
 
 ## 二、部署浏览器
-* 下载chrome，360安全卫士软件管理就有
+* 下载chrome，360安全卫士软件管理就有，或则链接：http://pan.baidu.com/s/1i3GhDg5 密码：sfpl
 * [配置浏览器](https://github.com/fxzy88/GoAgent/wiki/Proxy-SwitchySharp)
 
 ## 三、如何使用
