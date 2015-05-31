@@ -77,7 +77,7 @@ enable = 1
 
 编辑proxy.user.ini文件：
 
-**[iplist]**
+[iplist]
 
   **google_cn =  74.125.237.44|64.233.188.198|64.233.188.18|**
 
