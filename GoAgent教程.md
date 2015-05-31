@@ -97,7 +97,7 @@ enable = 1
 
 ![github](https://lh3.googleusercontent.com/-kLuPspBk0Ns/VWrf1rjcatI/AAAAAAAAAbo/_nmELJafQKE/w506-h930/JW2V38%2524V_GMSVBM4M5EBE%257E0.png)
 
-* 你也可以按照上图选择自由切换，自由切换模式下，遇到打不开的网页，点新建规则，把www换成*即可。
+* 你也可以按照上图选择自由切换，自由切换模式下，遇到打不开的网页，点新建规则，把www换成*，然后刷新即可。
 
 
 
