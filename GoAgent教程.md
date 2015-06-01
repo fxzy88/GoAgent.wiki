@@ -98,6 +98,7 @@ enable = 1
 ![github](https://lh3.googleusercontent.com/-kLuPspBk0Ns/VWrf1rjcatI/AAAAAAAAAbo/_nmELJafQKE/w506-h930/JW2V38%2524V_GMSVBM4M5EBE%257E0.png)
 
 * 你也可以按照上图选择自由切换，自由切换模式下，遇到打不开的网页，点新建规则，把www换成*，然后刷新即可。
+* 如果链接后提示出现SSL错误，或则没有真正的连接到某网站，亦或则不是私密链接，请点[这](https://github.com/fxzy88/GoAgent/wiki/%E8%A7%A3%E5%86%B3SSL%E9%94%99%E8%AF%AF)
 
 
 
