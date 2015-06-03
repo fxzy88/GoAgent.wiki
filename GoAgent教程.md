@@ -65,7 +65,7 @@ enable = 1
 
 **appid= asd12|asd13|asd14**
 
-**password= **
+**password=**
 
 
 编辑proxy.user.ini文件：
