@@ -13,8 +13,7 @@
 
  * 上传GoAgent的服务端程序到创建好的appid
 
-     1.下载GoAgent主程序，链接：http://pan.baidu.com/s/1hqBzLVe 密码：sx7k  （3.1.2版本）
-链接：http://pan.baidu.com/s/1o6FrsBw 密码：qhrx  （3.2.3版本）
+     1.下载GoAgent主程序，链接：http://pan.baidu.com/s/1o6FrsBw 密码：qhrx  （3.2.3版本）
 
 
 
@@ -54,9 +53,7 @@
 
 
 ## 二、编写配置文件
-* 3.1.2这样填写（proxy.ini文件）：找到[gae] enable= 1这两行，把appid和password填上去。然后依次打开server文件夹，gae文件夹。然后用记事本打开gae.py文件，你会看到 #!/usr/bin/env python # coding:utf-8 __version__ = '3.2.0' __password __  = ''  
-这样一串字符，你看看最后password __  = ''引号里面是否有字符，如果有字符，则在[gae]password= 后面填上该字符，没有就不填。
-
+* proxy.ini文件：找到[gae] enable= 1这两行，把appid填上去:
 
 
 [gae]
