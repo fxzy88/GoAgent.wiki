@@ -65,7 +65,7 @@ enable = 1
 **password=**
 
 
-编辑proxy.user.ini文件：
+* 编辑proxy.user.ini文件：
 
 [iplist]
 
