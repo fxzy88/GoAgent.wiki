@@ -54,7 +54,15 @@
 
 
 ## 二、编写配置文件
-* 3.1.2这样填写（proxy.ini文件）：找到[gae] enable= 1这两行，把appid和password填上去，3.2.3版本password=后面空着
+* 3.1.2这样填写（proxy.ini文件）：找到[gae] enable= 1这两行，把appid和password填上去。然后依次打开server文件夹，gae文件夹。然后用记事本打开gae.py文件，你会看到
+
+#!/usr/bin/env python
+# coding:utf-8
+
+__version__ = '3.2.0'
+__password__ = ''  
+
+这样一串字符，你看看最后引号里面是否有字符，如果有字符，则在password= 后面填上。
 
 [gae]
 
@@ -73,7 +81,7 @@ enable = 1
 
   **google_hk =  74.125.237.44|64.233.188.198|64.233.188.18|**
 
- * **注意从其他地方下载的3.1.2版本也不需要填。因为我这里提供的这个设置了密码，默认的是没有密码的，所以需要填写，切记！ip填的是用**gogo搜出来的ip**，也可以随意填，然后用[GoGo搜ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)导入。还有一点就是，上述地方**，**=后面都有空格**。
+ * ip填的是用**gogo搜出来的ip**，也可以随意填，然后用[GoGo搜ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)导入。还有一点就是，上述地方**，**=后面都有空格**。
 
 
 ## 三、部署浏览器
