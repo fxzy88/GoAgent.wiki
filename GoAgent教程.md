@@ -55,7 +55,7 @@
 
 ## 二、编写配置文件
 * 3.1.2这样填写（proxy.ini文件）：找到[gae] enable= 1这两行，把appid和password填上去。然后依次打开server文件夹，gae文件夹。然后用记事本打开gae.py文件，你会看到 #!/usr/bin/env python # coding:utf-8 __version__ = '3.2.0' __password __  = ''  
-这样一串字符，你看看最后password__ = ''引号里面是否有字符，如果有字符，则在password= 后面填上，没有就不填。
+这样一串字符，你看看最后password __  = ''引号里面是否有字符，如果有字符，则在password= 后面填上，没有就不填。
 
 
 
