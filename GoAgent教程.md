@@ -65,7 +65,7 @@ enable = 1
 **password=**
 
 
-* 编辑proxy.user.ini文件：
+* 编辑proxy.user.ini文件：新建记事本文件，重命名为proxy.user.ini，里面填写：
 
 [iplist]
 
