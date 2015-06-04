@@ -73,7 +73,7 @@ enable = 1
 
   **google_hk =  74.125.237.44|64.233.188.198|64.233.188.18|**
 
- * ip填的是用**gogo搜出来的ip**，也可以随意填，然后用[GoGo搜ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)导入。还有一点就是，上述地方**，**=后面都有空格**。
+ * ip填的是用**gogo搜出来的ip**，也可以按照上述格式随意填，然后用[GoGo搜ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)导入。还有一点就是，上述地方**，**=后面都有空格**。
 
 
 ## 三、部署浏览器
