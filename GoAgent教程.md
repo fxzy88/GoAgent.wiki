@@ -35,7 +35,7 @@
 
      3.转到这个页面：https://www.google.com/settings/security/lesssecureapps 将不够安全的应用的访问权限设置成启用。
 
-     4.打开VPN  没有的去下载  或则使用我分享的[代理](https://github.com/fxzy88/GoAgent/wiki/Chrome-GAE)(配置好的GoAgent），打开代理，即那个黑色的窗口。
+     4.打开VPN  没有的去下载  或则使用我分享的[代理](https://github.com/fxzy88/GoAgent/wiki/Chrome-GAE)(配置好的GoAgent），打开代理，即那个黑色的窗口。你也可以修改hosts文件，保证能打开外网即可。
 
      5.将IE代理服务器设置成127.0.0.1:8087，方法：[方法点这](https://github.com/fxzy88/GoAgent/wiki/IE%E4%BB%A3%E7%90%86%E8%AE%BE%E7%BD%AE)
 
