@@ -96,6 +96,7 @@ enable = 1
 
  * ip填的是用**gogo搜出来的ip**，也可以按照上述格式随意填，然后用[GoGo搜ip](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)导入。还有一点就是，上述地方，**=后面都有空格**。
 
+* ip更新方法除了gogo搜外，还可以使用gvs工具获取，[方法点此](https://github.com/fxzy88/GoAgent/wiki/%E6%90%9Cip%E6%95%99%E7%A8%8B)，在最下面
 
 ## 三、部署浏览器
 * 下载chrome，360安全卫士软件管理就有，或则链接(不支持在线更新)：http://pan.baidu.com/s/1i3GhDg5 密码：sfpl
