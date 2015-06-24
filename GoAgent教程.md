@@ -67,7 +67,7 @@
 
 
 ## 二、编写配置文件
-* proxy.ini文件：找到[gae] enable= 1这两行，把appid填上去:
+* proxy.ini文件（local文件夹里）：找到[gae] enable= 1这两行，把appid填上去:
 
 
 [gae]
@@ -79,7 +79,7 @@ enable = 1
 **password=**
 
 
-* 编辑proxy.user.ini文件：新建记事本文件，重命名为proxy.user.ini，里面填写：
+* 编辑proxy.user.ini文件(local文件夹下）：新建记事本文件，重命名为proxy.user.ini，里面填写：
 
 [iplist]
 
