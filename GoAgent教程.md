@@ -104,7 +104,7 @@ enable = 1
 * [配置浏览器](https://github.com/fxzy88/GoAgent/wiki/Proxy-SwitchySharp)
 
 ## 四、如何使用
-* 代开GoAgent
+* 打开GoAgent
 * 打开chrome，选择8087全局代理(GoAgent)
 
 ![github](https://lh3.googleusercontent.com/-kLuPspBk0Ns/VWrf1rjcatI/AAAAAAAAAbo/_nmELJafQKE/w506-h930/JW2V38%2524V_GMSVBM4M5EBE%257E0.png)
