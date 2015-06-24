@@ -22,3 +22,5 @@
 
 ## gogo2.3.9版下载链接：http://pan.baidu.com/s/1pJOcKg7 密码：e3x1   
 ## gogo自带好ip版链接：http://pan.baidu.com/s/1gdzqJy7 密码：o18f
+
+## 也可以使用gvs工具获取IP(内有方法）：链接：http://pan.baidu.com/s/1qWqmrbI 密码：0i4i
