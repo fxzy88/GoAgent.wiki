@@ -65,7 +65,7 @@
  ![genotype matrix format](https://lh4.googleusercontent.com/5bpl0ftP-lQg_8gj4tf8XmjpTPxuAeTkfBqvjvEJC9I=w469-h143-no)
 
 
-* 打开GAE首页：https://appengine.google.com/，看看创建的appid的状态Status是不是Running，如果是Running就说明真的上传成功了。
+* 打开GAE首页：https://appengine.google.com/， 看看创建的appid的状态Status是不是Running，如果是Running就说明真的上传成功了。
 
 ## 二、编写配置文件
 * proxy.ini文件（local文件夹里）：找到[gae] enable= 1这两行，把appid填上去:
