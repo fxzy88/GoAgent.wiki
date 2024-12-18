@@ -1,11 +1,7 @@
-### 赛风    链接：http://pan.baidu.com/s/1gdGkOKj       
-### 密码：crcl
-### 自由门   链接：http://pan.baidu.com/s/1o63fvEq       
-### 密码：z9na
-### 无界    链接：http://pan.baidu.com/s/1hqpe4TY        
-### 密码：b2pc
+立即下载，快连VPN免费体验 - 邀请注册，立享无限叠加免费流量，轻松畅游网络无忧。超值优惠，最佳选择，满足您所有需求，享受优质服务，尽在其中。
 
-***
-## 说明：
-### 1、这三个VPN免费，无流量时间限制，但是时好时坏。
-### 2、这三个VPN只是临时用还好，如果打算长期用，电脑端建议使用[GAE+chrome](https://github.com/fxzy88/GoAgent/wiki/Chrome-GAE)或则[GAE+Firefox](https://github.com/fxzy88/GoAgent/wiki/Firefox-GAE)或其他收费的VPN，安卓端使用[fqrouter](http://www.2265.com/fqlyq)
+快连VPN，稳定连接下载：
+https://expvpn.net
+https://vpndapps.com
+https://letsvpnt.com
+https://letskuailian.com
